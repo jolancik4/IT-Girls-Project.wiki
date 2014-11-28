@@ -1,4 +1,6 @@
 Welcome to the IT-Girls-Project wiki!
+My project will focus on developing an on-line store with herbs and spices as well as propositions of great recipes that uses presented products as ingredients. The second part may become the second part of this project, first I want to focus myself of getting to know the programs, coding in Ruby, and the recipes part can be implemented later in 2.0 version :)
+
 
 First weeks - Meet up girls!
 
