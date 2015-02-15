@@ -1,0 +1,5 @@
+Hi guys, as the project will soon be over, I would like to take this opportunity to thank my greatest mentor Jana for all the work and all the help that she gave me throughout the last few months. You're great Jana!
+
+I'm really grateful for taking part in this project, the website is looking great, it has all the functionalities of an on line store, I'm now working on layout with Bootstrap.
+
+Just Learn IT, Girl, and have fun!
